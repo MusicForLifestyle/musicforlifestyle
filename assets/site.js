@@ -1,0 +1,2 @@
+document.querySelector(".menu-toggle")?.addEventListener("click",()=>{const nav=document.querySelector("nav");const button=document.querySelector(".menu-toggle");const open=nav.classList.toggle("open");button.setAttribute("aria-expanded",String(open));});
+const video=document.querySelector(".background video");video?.addEventListener("canplay",()=>video.play().catch(()=>{}));
